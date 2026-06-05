@@ -1,0 +1,30 @@
+{
+  "conversation_history": {
+    "chat": [
+      {
+        "role": "user",
+        "content": "هلا"
+      },
+      {
+        "role": "assistant",
+        "content": "هلا! كيف حالك اليوم؟ 😊"
+      }
+    ],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": []
+  },
+  "model_mapping": {
+    "chat": "gemma3:4b",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general",
+    "prompt": "gemma3:4b"
+  },
+  "meta": {
+    "title": "طلب ترجمة نص عربي",
+    "created_at": "2026-02-12T03:02:42.136463",
+    "updated_at": "2026-02-12T03:03:24.996558"
+  }
+}

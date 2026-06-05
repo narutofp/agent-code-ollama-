@@ -1,0 +1,19 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": []
+  },
+  "model_mapping": {
+    "chat": "gemma3:4b",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general"
+  },
+  "meta": {
+    "title": "بحث معلومات بالإنترنت",
+    "created_at": "2026-02-06T06:59:10.115461",
+    "updated_at": "2026-02-06T07:20:29.362292"
+  }
+}

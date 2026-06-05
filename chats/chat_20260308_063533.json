@@ -1,0 +1,23 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": []
+  },
+  "model_mapping": {
+    "chat": "chat",
+    "code": "code",
+    "testing": "testing",
+    "general": "general",
+    "prompt": "prompt",
+    "agent": "agent"
+  },
+  "meta": {
+    "title": "Ù…Ø­Ø§Ø¯Ø«Ø© Ø¬Ø¯ÙŠØ¯Ø©",
+    "created_at": "2026-03-08T06:35:33.560308",
+    "updated_at": "2026-03-08T06:35:33.560454"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [
+      {
+        "role": "user",
+        "content": "You are generating a complete, runnable project with all required files.\nProject type hint: Choose the most suitable project type.\nUser request:\nسويلي برنامج بلغة c++ يسمع للمستخدم بادخال ارقام من 1 الى 12 ويقوم البرنامج بطباعة الشهر الذي يمثل الرقم الذي ادخله المستخدم\n\nRequirements:\n- Include every necessary file for a full project (source, config, build/run scripts, README).\n- If a database is relevant, include schema/migrations/seed files and connection config.\n- Avoid placeholders like 'TODO' or '...'; provide real, working content.\n- Keep paths relative and safe (no absolute paths).\n- Do NOT use Markdown code fences (no ```).\n- Do NOT include Markdown headings or prose outside file blocks.\n- Return ONLY file blocks in the exact format below, no extra text.\n\n===file: relative/path/to/file ===\n<file contents>\n===endfile===\n"
+      },
+      {
+        "role": "assistant",
+        "content": "===file: relative/path/to/main.cpp ===\n```cpp\n#include <iostream>\n#include <iomanip>\n\nusing namespace std;\n\nint main() {\n    int monthNumber;\n\n    cout << \"Enter a number between 1 and 12: \";\n    cin >> monthNumber;\n\n    if (monthNumber >= 1 && monthNumber <= 12) {\n        switch (monthNumber) {\n            case 1: cout << \"January\" << endl; break;\n            case 2: cout << \"February\" << endl; break;\n            case 3: cout << \"March\" << endl; break;\n            case 4: cout << \"April\" << endl; break;\n            case 5: cout << \"May\" << endl; break;\n            case 6: cout << \"June\" << endl; break;\n            case 7: cout << \"July\" << endl; break;\n            case 8: cout << \"August\" << endl; break;\n            case 9: cout << \"September\" << endl; break;\n            case 10: cout << \"October\" << endl; break;\n            case 11: cout << \"November\" << endl; break;\n            case 12: cout << \"December\" << endl; break;\n        }\n    } else {\n        cout << \"Invalid month number. Please enter a number between 1 and 12.\" << endl;\n    }\n\n    return 0;\n}\n===endfile===\n\n===file: relative/path/to/README.md ===\n```markdown\n# Month Name Program\n\nThis C++ program takes a number between 1 and 12 as input from the user and prints the corresponding month name.\n\n## How to Compile and Run\n\n1.  **Save:** Save the code as `main.cpp`.\n2.  **Compile:** Use a C++ compiler (like g++) to compile the code:\n    ```bash\n    g++ main.cpp -o month_name\n    ```\n3.  **Run:** Execute the compiled program:\n    ```bash\n    ./month_name\n    ```\n\n## Example\n\n```\nEnter a number between 1 and 12: 3\nMarch\n```\n```\nEnter a number between 1 and 12: 15\nInvalid month number. Please enter a number between 1 and 12.\n```\n```\n===endfile==="
+      }
+    ],
+    "testing": [],
+    "general": [],
+    "prompt": []
+  },
+  "model_mapping": {
+    "chat": "gemma3:4b",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general",
+    "prompt": "gemma3:4b"
+  },
+  "meta": {
+    "title": "محادثة جديدة",
+    "created_at": "2026-02-09T00:57:19.198374",
+    "updated_at": "2026-02-09T01:00:00.740389"
+  }
+}

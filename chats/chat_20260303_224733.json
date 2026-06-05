@@ -1,0 +1,23 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": []
+  },
+  "model_mapping": {
+    "chat": "deepseek-v3.1:671b-cloud",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general",
+    "prompt": "gemma3:4b",
+    "agent": "agent"
+  },
+  "meta": {
+    "title": "محادثة جديدة",
+    "created_at": "2026-03-03T22:47:33.106439",
+    "updated_at": "2026-03-03T22:51:33.624564"
+  }
+}

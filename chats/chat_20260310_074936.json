@@ -1,0 +1,32 @@
+{
+  "conversation_history": {
+    "chat": [
+      {
+        "role": "user",
+        "content": "مرحبا"
+      },
+      {
+        "role": "assistant",
+        "content": "أهلاً بك! كيف يمكنني مساعدتك اليوم؟ هل لديك سؤال محدد أو مشروع تحتاج إلى مساعدة فيه؟ \n\n(Ahlan bik! Kayfa yumkinuni musa'adatuk fi al-yawm? Hal ladayka su'al muhaddad aw mashrou' tahtaju ila musa'adat fihi?)\n\n**Translation:** Welcome! How can I help you today? Do you have a specific question or project you need assistance with?\n\nLet’s get straight to the point. To help me provide you with the best advice, could you tell me a little more about what you’re working on?  Are we talking about:\n\n*   **Programming (programming, debugging, etc.)?**  (تطوير البرامج، تصحيح الأخطاء، إلخ.)\n*   **Data Analysis (data analysis, visualization, etc.)?** (تحليل البيانات، التصور، إلخ.)\n*   **System Administration (system administration, server setup, etc.)?** (إدارة الأنظمة، إعداد الخوادم، إلخ.)\n*   **Something else entirely?** (شيء آخر تمامًا؟)"
+      }
+    ],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": []
+  },
+  "model_mapping": {
+    "chat": "gemma3:4b",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general",
+    "prompt": "gemma3:4b",
+    "agent": "gemma3:4b"
+  },
+  "meta": {
+    "title": "مرحبا",
+    "created_at": "2026-03-10T07:49:36.582010",
+    "updated_at": "2026-03-10T07:50:14.212991"
+  }
+}

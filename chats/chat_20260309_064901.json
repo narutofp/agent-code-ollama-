@@ -1,0 +1,46 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [
+      {
+        "role": "system",
+        "content": "PROJECT_CONTEXT_V2\nfiles_indexed=2\nfiles_included=2\nskipped_budget=0\n\n===file: index.html ===\n<!DOCTYPE html>\n<html lang=\"ar\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Text إلى PDF</title>\n    <style>\n        .container { max-width: 600px; margin: 0 auto; padding: 20px; }\n        .form-group { margin-bottom: 15px; }\n        label { display: block; margin-bottom: 5px; }\n        input[type=\"text\"], input[type=\"password\"] { width: 100%; padding: 8px; }\n        button { padding: 10px 15px; background-color: #007bff; color: white; border: none; cursor: pointer; }\n        button:hover { background-color: #0056b3; }\n        .hidden { display: none; }\n        #pdfConverter { margin-top: 30px; }\n    </style>\n</head>\n<body dir=\"auto\">\n    <div class=\"container\">\n        <div id=\"authSection\">\n            <h2>تسجيل الدخول</h2>\n            <div class=\"form-group\">\n                <label for=\"usernameInput\">اسم المستخدم:</label>\n                <input type=\"text\" id=\"usernameInput\" required>\n            </div>\n            <div class=\"form-group\">\n                <label for=\"passwordInput\">كلمة المرور:</label>\n                <input type=\"password\" id=\"passwordInput\" required>\n            </div>\n            <button onclick=\"login()\">تسجيل الدخول</button>\n            \n            <h3>أو إنشاء حساب جديد</h3>\n            <div class=\"form-group\">\n                <label for=\"newUsername\">اسم المستخدم الجديد:</label>\n                <input type=\"text\" id=\"newUsername\" required>\n            </div>\n            <div class=\"form-group\">\n                <label for=\"newPassword\">كلمة المرور الجديدة:</label>\n                <input type=\"password\" id=\"newPassword\" required>\n            </div>\n            <button onclick=\"register()\">إنشاء حساب</button>\n        </div>\n        \n        <div id=\"pdfConverter\" class=\"hidden\">\n            <h1 style=\"text-align: center;\">محول نص إلى PDF</h1>\n            <textarea id=\"textInput\" rows=\"10\" cols=\"50\"></textarea>\n            <button onclick=\"generatePDF()\">إنشاء PDF</button>\n        </div>\n    </div>\n\n    <script src=\"login.js\"></script>\n    <script>\n        // Registration function\n        function register() {\n            var newUsername = document.getElementById('newUsername').value;\n            var newPassword = document.getElementById('newPassword').value;\n            \n            if(newUsername && newPassword) {\n                // Save user to localStorage (in a real app, this would be server-side)\n                localStorage.setItem('user_' + newUsername, newPassword);\n                alert('تم إنشاء الحساب بنجاح! يمكنك الآن تسجيل الدخول.');\n            } else {\n                alert('يرجى ملء جميع الحقول');\n            }\n        }\n        \n        // Show PDF converter after successful login\n        function showPDFConverter() {\n            document.getElementById('authSection').classList.add('hidden');\n            document.getElementById('pdfConverter').classList.remove('hidden');\n        }\n    </script>\n</body>\n</html>\n===endfile===\n\n===file: login.js ===\nfunction login() {\n  var username = document.getElementById('usernameInput').value;\n  var password = document.getElementById('passwordInput').value;\n\n  // Simple authentication (in a real app, this would be server-side)\n  if ((username === 'admin' && password === 'secret') || \n      (localStorage.getItem('user_' + username) === password)) {\n    // Grant access to the page\n    showPDFConverter();\n  } else {\n    // Alert user of invalid credentials\n    alert('اسم المستخدم أو كلمة المرور غير صحيحة');\n  }\n  \n}\n===endfile===\n"
+      }
+    ],
+    "testing": [],
+    "general": [
+      {
+        "role": "system",
+        "content": "PROJECT_CONTEXT_V2\nfiles_indexed=2\nfiles_included=2\nskipped_budget=0\n\n===file: index.html ===\n<!DOCTYPE html>\n<html lang=\"ar\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <title>Text إلى PDF</title>\n    <style>\n        .container { max-width: 600px; margin: 0 auto; padding: 20px; }\n        .form-group { margin-bottom: 15px; }\n        label { display: block; margin-bottom: 5px; }\n        input[type=\"text\"], input[type=\"password\"] { width: 100%; padding: 8px; }\n        button { padding: 10px 15px; background-color: #007bff; color: white; border: none; cursor: pointer; }\n        button:hover { background-color: #0056b3; }\n        .hidden { display: none; }\n        #pdfConverter { margin-top: 30px; }\n    </style>\n</head>\n<body dir=\"auto\">\n    <div class=\"container\">\n        <div id=\"authSection\">\n            <h2>تسجيل الدخول</h2>\n            <div class=\"form-group\">\n                <label for=\"usernameInput\">اسم المستخدم:</label>\n                <input type=\"text\" id=\"usernameInput\" required>\n            </div>\n            <div class=\"form-group\">\n                <label for=\"passwordInput\">كلمة المرور:</label>\n                <input type=\"password\" id=\"passwordInput\" required>\n            </div>\n            <button onclick=\"login()\">تسجيل الدخول</button>\n            \n            <h3>أو إنشاء حساب جديد</h3>\n            <div class=\"form-group\">\n                <label for=\"newUsername\">اسم المستخدم الجديد:</label>\n                <input type=\"text\" id=\"newUsername\" required>\n            </div>\n            <div class=\"form-group\">\n                <label for=\"newPassword\">كلمة المرور الجديدة:</label>\n                <input type=\"password\" id=\"newPassword\" required>\n            </div>\n            <button onclick=\"register()\">إنشاء حساب</button>\n        </div>\n        \n        <div id=\"pdfConverter\" class=\"hidden\">\n            <h1 style=\"text-align: center;\">محول نص إلى PDF</h1>\n            <textarea id=\"textInput\" rows=\"10\" cols=\"50\"></textarea>\n            <button onclick=\"generatePDF()\">إنشاء PDF</button>\n        </div>\n    </div>\n\n    <script src=\"login.js\"></script>\n    <script>\n        // Registration function\n        function register() {\n            var newUsername = document.getElementById('newUsername').value;\n            var newPassword = document.getElementById('newPassword').value;\n            \n            if(newUsername && newPassword) {\n                // Save user to localStorage (in a real app, this would be server-side)\n                localStorage.setItem('user_' + newUsername, newPassword);\n                alert('تم إنشاء الحساب بنجاح! يمكنك الآن تسجيل الدخول.');\n            } else {\n                alert('يرجى ملء جميع الحقول');\n            }\n        }\n        \n        // Show PDF converter after successful login\n        function showPDFConverter() {\n            document.getElementById('authSection').classList.add('hidden');\n            document.getElementById('pdfConverter').classList.remove('hidden');\n        }\n    </script>\n</body>\n</html>\n===endfile===\n\n===file: login.js ===\nfunction login() {\n  var username = document.getElementById('usernameInput').value;\n  var password = document.getElementById('passwordInput').value;\n\n  // Simple authentication (in a real app, this would be server-side)\n  if ((username === 'admin' && password === 'secret') || \n      (localStorage.getItem('user_' + username) === password)) {\n    // Grant access to the page\n    showPDFConverter();\n  } else {\n    // Alert user of invalid credentials\n    alert('اسم المستخدم أو كلمة المرور غير صحيحة');\n  }\n  \n}\n===endfile===\n"
+      }
+    ],
+    "prompt": [],
+    "agent": [
+      {
+        "role": "user",
+        "content": "اضف الى صفحة الويب ميزة تعديل حجم الخط ولون الخط وحجم الصفحة اذا كانت a4 او a3"
+      },
+      {
+        "role": "user",
+        "content": "ضف الى صفحة الويب ميزة تعديل حجم الخط ولون الخط وحجم الصفحة اذا كانت a4 او a3"
+      },
+      {
+        "role": "user",
+        "content": "اضف الى صفحة الويب ميزة تعديل حجم الخط ولون الخط وحجم الصفحة اذا كانت a4 او a3"
+      }
+    ]
+  },
+  "model_mapping": {
+    "chat": "deepseek-coder:6.7b",
+    "code": "deepseek-coder:6.7b",
+    "testing": "deepseek-coder:6.7b",
+    "general": "general",
+    "prompt": "deepseek-coder:6.7b",
+    "agent": "deepseek-coder:6.7b"
+  },
+  "meta": {
+    "title": "اضف الى صفحة الويب ميزة تعديل حجم الخط ولون الخط وحجم الصفحة اذا كانت a4 او a3",
+    "created_at": "2026-03-09T06:49:01.645722",
+    "updated_at": "2026-03-09T07:09:16.794591"
+  }
+}

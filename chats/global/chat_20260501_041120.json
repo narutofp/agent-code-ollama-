@@ -1,0 +1,25 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": []
+  },
+  "model_mapping": {
+    "chat": "sonnet",
+    "code": "sonnet",
+    "testing": "sonnet",
+    "general": "general",
+    "prompt": "sonnet",
+    "agent": "sonnet"
+  },
+  "model_provider": "ollama",
+  "meta": {
+    "title": "New chat",
+    "created_at": "2026-05-01T04:11:20.519144",
+    "updated_at": "2026-05-01T04:11:20.519144",
+    "project_path": ""
+  }
+}

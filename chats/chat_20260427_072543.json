@@ -1,0 +1,23 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": []
+  },
+  "model_mapping": {
+    "chat": "qwen3.5:cloud",
+    "code": "qwen3.5:cloud",
+    "testing": "qwen3.5:cloud",
+    "general": "general",
+    "prompt": "qwen3.5:cloud",
+    "agent": "qwen3.5:cloud"
+  },
+  "meta": {
+    "title": "New chat",
+    "created_at": "2026-04-27T07:25:43.623613",
+    "updated_at": "2026-04-27T07:25:43.624161"
+  }
+}

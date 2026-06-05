@@ -1,0 +1,42 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [
+      {
+        "role": "system",
+        "content": "PROJECT_CONTEXT_V2\nfiles_indexed=0\nfiles_included=0\nskipped_budget=0\n\n"
+      }
+    ],
+    "testing": [],
+    "general": [
+      {
+        "role": "system",
+        "content": "PROJECT_CONTEXT_V2\nfiles_indexed=0\nfiles_included=0\nskipped_budget=0\n\n"
+      }
+    ],
+    "prompt": [],
+    "agent": [
+      {
+        "role": "user",
+        "content": "اعمل لي برنامج بلغة c sharp بواجهة رسومية مخصص لخزن بضائع وبيعها يعني البرنامج يكون كاشير لتخزين بضائع باقسام مختلفة واسعار مختلفة وكميات مختلفة وعند البيع يخصم من الكمية الموجودة واريدك ايضا ان تعمل قاعدة بيانات بلغة sql server"
+      },
+      {
+        "role": "assistant",
+        "content": "The agent failed to parse the model output in the required format\n(THOUGHT/ACTION/ARGS or FINAL_ANSWER).\nTechnical details: ARGS must be valid JSON object: Extra data: line 1 column 4 (char 3)\n\nTry one of these:\n- Use a coding model that follows strict formatting better.\n- Split the request into smaller steps.\n"
+      }
+    ]
+  },
+  "model_mapping": {
+    "chat": "deepseek-coder:6.7b",
+    "code": "deepseek-coder:6.7b",
+    "testing": "deepseek-coder:6.7b",
+    "general": "general",
+    "prompt": "deepseek-coder:6.7b",
+    "agent": "deepseek-coder:6.7b"
+  },
+  "meta": {
+    "title": "اعمل لي برنامج بلغة c sharp بواجهة رسومية مخصص لخزن بضائع وبيعها يعني البرنامج ي",
+    "created_at": "2026-03-10T07:50:55.842075",
+    "updated_at": "2026-03-10T07:55:11.913236"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": []
+  },
+  "model_mapping": {
+    "chat": "chat",
+    "code": "code",
+    "testing": "testing",
+    "general": "general",
+    "prompt": "prompt"
+  },
+  "meta": {
+    "title": "محادثة جديدة",
+    "created_at": "2026-02-09T00:47:39.418678",
+    "updated_at": "2026-02-09T00:47:39.418763"
+  }
+}

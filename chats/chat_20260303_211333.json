@@ -1,0 +1,23 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": []
+  },
+  "model_mapping": {
+    "chat": "gemma3:4b",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general",
+    "prompt": "gemma3:4b",
+    "agent": "agent"
+  },
+  "meta": {
+    "title": "محادثة جديدة",
+    "created_at": "2026-03-03T21:13:33.707193",
+    "updated_at": "2026-03-03T21:13:41.952546"
+  }
+}

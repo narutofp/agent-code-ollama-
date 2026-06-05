@@ -1,0 +1,32 @@
+{
+  "conversation_history": {
+    "chat": [
+      {
+        "role": "user",
+        "content": "هلا هل تستطيع ان تعمل لي تقرير عن الفرق بين لغة البرمجة بايثون وc++"
+      },
+      {
+        "role": "user",
+        "content": "اعمل التقرير باللغة الانكليزي"
+      },
+      {
+        "role": "assistant",
+        "content": "خطأ: TimeoutError TimeoutError()"
+      }
+    ],
+    "code": [],
+    "testing": [],
+    "general": []
+  },
+  "model_mapping": {
+    "chat": "gemma3:4b",
+    "code": "gemma3:4b",
+    "testing": "gemma3:4b",
+    "general": "general"
+  },
+  "meta": {
+    "title": "خطأ في الاتصال: TimeoutError TimeoutError()",
+    "created_at": "2026-02-06T07:38:59.047381",
+    "updated_at": "2026-02-07T00:49:50.663359"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [
+      {
+        "role": "system",
+        "content": "PROJECT_CONTEXT_V2\nfiles_indexed=0\nfiles_included=0\nskipped_budget=0\n\n"
+      }
+    ],
+    "testing": [],
+    "general": [
+      {
+        "role": "system",
+        "content": "PROJECT_CONTEXT_V2\nfiles_indexed=0\nfiles_included=0\nskipped_budget=0\n\n"
+      }
+    ],
+    "prompt": [],
+    "agent": [
+      {
+        "role": "user",
+        "content": "اريدك ان تعمل لي صفحة ويب يكون فيها واجهة لتسجيل الدخول وانشاء حساب واريدك ايضا ان تعمل لي قاعدة بيانات لتخزين كل معلومات الصفحة واريد ايضا ان يكون بعد تسجيل الدخول صفحة لقياس كتلة الجسم واحتياج الانسان من بروتين ودهون وسكرات وكارب وايضا يجب تخزين معلومات كل المستخدمين يعني عند ادخال معلومات المستخدم في صفحة انشاء حساب يجب ادخال معلومات جسم المستخدم ايضا وعتمادها داخل صفحة عرض معلومات كتلة الجسم واحتياجه من الاكل ويجب ايضا تحديد اذا كان يريد ان يخسر وزن او زيادة وزن"
+      },
+      {
+        "role": "assistant",
+        "content": "The agent failed to parse the model output in the required format\n(THOUGHT/ACTION/ARGS or FINAL_ANSWER).\nTechnical details: ARGS must be valid JSON object: Extra data: line 3 column 1 (char 5)\n\nTry one of these:\n- Use a coding model that follows strict formatting better.\n- Split the request into smaller steps.\n"
+      }
+    ]
+  },
+  "model_mapping": {
+    "chat": "deepseek-coder:6.7b",
+    "code": "deepseek-coder:6.7b",
+    "testing": "deepseek-coder:6.7b",
+    "general": "general",
+    "prompt": "deepseek-coder:6.7b",
+    "agent": "deepseek-coder:6.7b"
+  },
+  "meta": {
+    "title": "اريدك ان تعمل لي صفحة ويب يكون فيها واجهة لتسجيل الدخول وانشاء حساب واريدك ايضا ",
+    "created_at": "2026-04-28T01:37:37.028482",
+    "updated_at": "2026-04-28T01:42:53.765286"
+  }
+}

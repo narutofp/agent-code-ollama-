@@ -1,0 +1,30 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": [],
+    "prompt": [],
+    "agent": [
+      {
+        "role": "user",
+        "content": "اعمل لي برنامج بلغة c شارب ويكون برنامج لادارة صيدلية ويكون فيه قاعدة بيانات بلغة sql server"
+      }
+    ]
+  },
+  "model_mapping": {
+    "chat": "deepseek-coder:6.7b",
+    "code": "deepseek-coder:6.7b",
+    "testing": "deepseek-coder:6.7b",
+    "general": "general",
+    "prompt": "deepseek-coder:6.7b",
+    "agent": "deepseek-coder:6.7b"
+  },
+  "model_provider": "ollama",
+  "meta": {
+    "title": "اعمل لي برنامج بلغة c شارب ويكون برنامج لادارة صيدلية ويكون فيه قاعدة بيانات بلغ",
+    "created_at": "2026-05-28T07:02:39.616238",
+    "updated_at": "2026-05-28T07:06:49.234323",
+    "project_path": "D:\\program work\\AI AGNT\\web test"
+  }
+}

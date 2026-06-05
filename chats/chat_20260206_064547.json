@@ -1,0 +1,14 @@
+{
+  "conversation_history": {
+    "chat": [],
+    "code": [],
+    "testing": [],
+    "general": []
+  },
+  "model_mapping": {
+    "chat": "chat",
+    "code": "code",
+    "testing": "testing",
+    "general": "general"
+  }
+}
